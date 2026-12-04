@@ -1,6 +1,7 @@
 ---
 date: 2026-12-05
 authors: [kazikai]
+slug: simon-willison-ai-98
 categories: [인사이트]
 draft: true
 ---

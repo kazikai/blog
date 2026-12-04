@@ -17,6 +17,7 @@ uv run mkdocs serve      # http://127.0.0.1:8000 (draft 글도 보임)
 ---
 date: 2026-12-05
 authors: [kazikai]
+slug: my-post-slug   # 영문 URL
 categories: [인사이트]
 draft: true        # 공개할 때 지우기
 ---
