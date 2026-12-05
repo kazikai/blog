@@ -2,7 +2,7 @@
 date: 2026-12-05
 authors: [kazikai]
 slug: simon-willison-ai-98
-categories: [인사이트]
+categories: [읽고 남긴 생각]
 ---
 
 # 쉬워지지 않는다, 빨라질 뿐
