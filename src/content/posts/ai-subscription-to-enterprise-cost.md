@@ -113,9 +113,9 @@ Claude Pro, ChatGPT Plus의 Work·Codex, Google AI Pro의 Antigravity에는 **5�
 
 개인 구독에서 "월 2~3만 원으로 이만큼 했는데?"라고 느낀 작업을 회사에서 하려면, 먼저 계약에 포함된 사용량이 어디까지인지 확인해야 합니다. 포함량을 넘어 종량제로 처리하는 작업은 실제 토큰 사용량과 계약 단가를 기준으로 비용을 잡을 수 있습니다.
 
-엔터프라이즈를 검토할 때는 가격표와 함께 **보안 설정, 계정·권한 관리, 감사 로그, 업무 데이터의 처리 기준**을 봅니다. 예를 들어 OpenAI와 Anthropic은 기업용 서비스의 입력·출력을 기본 설정에서 모델 학습에 사용하지 않는다고 안내합니다. [OpenAI 기업 데이터 정책](https://openai.com/business-data/) · [Anthropic 기업 데이터 정책](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)
+> 결국 엔터프라이즈는 **보안, 계정·권한 관리, 감사 로그, 그리고 "사내 정보를 학습하지 않는다"는 보장의 대가로 개인 구독보다 10배 가까이 비싼 값을 치르는 셈**입니다. ([OpenAI 기업 데이터 정책](https://openai.com/business-data/) · [Anthropic 기업 데이터 정책](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training))
 
-신모델이 나오고 리셋권을 준다고 하면 저도 반갑습니다. 개인 계정으로 계속 쓸 거라면 **내 대화가 모델 개선에 쓰이는지**도 확인해 볼 일입니다. 서비스마다 모델 개선 설정과 피드백 데이터 처리 방식이 다릅니다. [ChatGPT 데이터 설정](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) · [Claude 개인 데이터 정책](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) · [Gemini 앱 개인정보 안내](https://support.google.com/gemini/answer/13594961)
+뒤집어 말하면, 개인 구독이 이렇게 싼 건 **내 AI 사용 데이터를 먹이로 내어주고 싸게 쓰는 구조**에 가깝습니다. 신모델 나올 때마다 "사용량 리셋해 드립니다", "리셋권 쏩니다" 하면 다들 좋아하지만, 솔직히 그건 실사용 테스트와 데이터 확보가 목적이라고 봅니다. **마냥 좋아할 일이 아닙니다.** (하지만 어쩔 수 없습니다. 써야죠..) 개인 계정으로 계속 쓸 거라면 각 서비스의 데이터 설정도 한 번쯤은 확인해 볼 일입니다. ([ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) · [Claude](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) · [Gemini](https://support.google.com/gemini/answer/13594961))
 
 ## 업무 범위별로 체감하는 월 비용 기준
 
@@ -140,7 +140,7 @@ Claude Pro, ChatGPT Plus, Google AI Pro 3종 조합입니다. 개인 프로젝�
 
 다만 무작정 열어 두기만 하면 낭비도 금방 커집니다. Anthropic이 공식 [Usage Limit Best Practices](https://support.claude.com/en/articles/9797557-usage-limit-best-practices) 문서에서 강조하는 원칙과 실무 경험을 합쳐 보면, 몇 가지 습관만 지켜도 비용과 리밋 소모를 크게 줄일 수 있습니다.
 
-- **작업 난이도에 따라 모델 나누기**: 단순 요약, 초안 정리, 반복 코드는 가성비 모델에 맡기고, 복잡한 설계나 까다로운 디버깅에만 상위 모델을 씁니다. 그래서 작업에 맞는 모델을 고르기 위해 **llm-pick**도 직접 만들었는데, 이 이야기는 따로 글로 정리해 보겠습니다.
+- **작업 난이도에 따라 모델 나누기**: 단순 요약, 초안 정리, 반복 코드는 가성비 모델에 맡기고, 복잡한 설계나 까다로운 디버깅에만 상위 모델을 씁니다. 그래서 작업에 맞는 모델을 고르기 위해 **[llm-pick](https://llm-pick.pages.dev)**도 직접 만들었는데, 이 이야기는 따로 글로 정리해 보겠습니다.
 - **주제가 바뀌면 새 대화 열기**: 매 턴 이전 대화 전체를 다시 읽는 구조이므로, 하나의 긴 스레드에 모든 작업을 몰아넣지 않고 작업 단위로 세션을 끊어 불필요한 토큰 누적을 줄입니다.
 - **관련 요청은 묶어서, 반복 문서는 프로젝트/캐싱 활용**: 자잘한 질문을 여러 턴으로 쪼개기보다 한 번에 구체적으로 묶어 보내고, 자주 참조하는 문서는 매번 첨부하지 않고 Project 지식 베이스 등에 올려 프롬프트 캐싱 효과를 챙깁니다.
 - **균등 배분보다 차등 배분**: 조직 차원에서는 전원에게 똑같은 상한을 걸기보다, 사용량 데이터를 보면서 거의 안 쓰는 시트는 정리하고 실제로 성과를 내는 헤비 유저에게 예산을 더 열어 주는 편이 훨씬 효율적입니다.
