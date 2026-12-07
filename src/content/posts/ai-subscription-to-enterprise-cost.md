@@ -33,11 +33,13 @@ draft: false
 | **Google AI Pro (5TB)** | 월간 **₩29,000/월** · 연간 **₩290,000/년** | 월간 **29,000원** / 연간 **약 2.4만 원** | 5TB 스토리지(최대 5명 공유) + **Antigravity** + Gemini 앱/CLI |
 | **3종 합계** | — | **월 약 7.7만 ~ 8.7만 원** | 3개 모두 월간 결제 시 약 8.7만 원, Claude 전환 청구액과 Google 연간 요금으로 계산하면 약 7.7만 원 |
 
-실제로 제가 결제해 온 내역을 보면 이렇습니다.
+실제로 제가 결제해 온 요금제 화면과 청구 내역은 이렇습니다.
+
+![Claude Pro 요금제 화면: 월 \$19 표기(연간 \$220, 부가세 포함) 및 Max·Ultra \$110부터](../../assets/images/posts/ai-subscription-to-enterprise-cost/claude-plans.webp)
 
 ![Claude Pro 실제 결제 내역: 월간 US\$22.00 및 연간 전환 US\$213.38](../../assets/images/posts/ai-subscription-to-enterprise-cost/claude-billing.webp)
 
-Claude Pro 요금제 화면에는 연간 결제 옵션이 월 \$19로 표시됐습니다. 제 결제 내역에는 월간 **US\$22.00**, 2026년 7월 1일 연간 전환 시 **US\$213.38**이 찍혔습니다. 표의 연간 월 환산액은 이 전환 청구액을 12개월로 나눈 값입니다.
+Claude Pro는 요금제 화면에 월 \$19(연간 \$220, 부가세 포함)로 표시되지만, 실제 월간 결제 시에는 부가세가 붙어 매달 **US\$22.00**이 청구됩니다. 제 계정의 경우 2026년 7월 1일에 연간 결제로 전환하면서 기존 잔여 기간이 차감돼 **US\$213.38**이 결제됐고, 위 표의 연간 월 환산액은 이 금액을 12개월로 나눈 값입니다.
 
 ![ChatGPT Plus ₩29,000 및 Pro 100 타게팅 프로모션 ₩31,800 화면](../../assets/images/posts/ai-subscription-to-enterprise-cost/chatgpt-plans.webp)
 
